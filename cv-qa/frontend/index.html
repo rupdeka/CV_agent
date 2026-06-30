@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV Q&A</title>
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="title">
+          <div class="h1">CV Q&amp;A</div>
+          <div class="sub">Local-first, grounded answers with citations</div>
+        </div>
+        <div class="toggle">
+          <label class="switch">
+            <input id="globalToggle" type="checkbox" />
+            <span class="slider"></span>
+          </label>
+          <span class="toggleLabel">Include global knowledge (optional)</span>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="card">
+          <div class="cardTitle">Upload CVs (PDF/DOCX)</div>
+          <div class="row">
+            <input id="fileInput" type="file" multiple accept=".pdf,.docx" />
+            <button id="ingestBtn">Ingest</button>
+          </div>
+          <div id="ingestStatus" class="status"></div>
+          <div id="docList" class="docList"></div>
+        </section>
+
+        <section class="card">
+          <div class="cardTitle">Ask a question</div>
+          <div class="chat">
+            <div id="messages" class="messages"></div>
+            <div class="composer">
+              <input id="queryInput" type="text" placeholder="Ask anything about your CV(s)..." />
+              <button id="askBtn">Ask</button>
+              <button id="clearBtn" class="ghost">Clear</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="cardTitle">Cloud sync (encrypted index only)</div>
+          <div class="row">
+            <input id="syncFolder" type="text" placeholder="Path to your cloud-synced folder (local path)" />
+            <button id="saveSyncBtn">Save</button>
+            <button id="syncNowBtn">Sync now</button>
+          </div>
+          <div id="syncStatus" class="status"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/assets/app.js"></script>
+  </body>
+</html>
+

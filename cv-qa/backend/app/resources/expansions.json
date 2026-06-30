@@ -1,0 +1,9 @@
+{
+  "dob": ["date of birth", "birth date"],
+  "yoe": ["years of experience"],
+  "ctc": ["cost to company", "salary"],
+  "np": ["notice period"],
+  "aadhar": ["aadhaar", "unique identification number"],
+  "pan": ["permanent account number (India)"]
+}
+
